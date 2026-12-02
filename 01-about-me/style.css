@@ -1,0 +1,9 @@
+body { 
+    background: pink;
+    font-family: Arial, Helvetica, sans-serif;
+    color:brown
+}
+.intro {
+    font-size: 18px;
+    line-height: 1.5;
+}
