@@ -1,9 +1,12 @@
 body { 
     background: #f0f0f0;
     font-family: Arial, Helvetica, sans-serif;
-    color:brown
+    color: #333;
 }
 .intro {
     font-size: 18px;
     line-height: 1.5;
 }
+body { color: purple; }
+p    { color: orange; }
+.tip { color: green;  }
