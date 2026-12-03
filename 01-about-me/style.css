@@ -1,22 +1,48 @@
-* { 
-    box-sizing: border-box; 
+* {
+    box-sizing: border-box;
 }
 
-body { 
+body {
     background: #f0f0f0;
-    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
     color: #333;
     max-width: 720px;
     margin: 24px auto;
 }
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: semibold;
+    margin-bottom: 8px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
 .intro {
     font-size: 18px;
     line-height: 1.5;
 }
-.card{
+
+.card {
     background: #fff;
     padding: 16px;
     margin-bottom: 24px;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
